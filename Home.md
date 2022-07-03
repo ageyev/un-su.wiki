@@ -31,3 +31,6 @@ https://news.un.org/ru/audio/2015/10/1030441
 New York Times, 1992-01-03 : 
 "Frankly, we were lucky the General Assembly wasn't in session," a diplomat said. "Otherwise we might have had howls of fury to contend with." (Paul Lewis, West Acts to Defer Issue of New U.N. Council Seats, N.Y. Times, Jan. 3, 1992, at A6.)
 
+-------------- 
+
+[Links and references](/Links-and-references)
