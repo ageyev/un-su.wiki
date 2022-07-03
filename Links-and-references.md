@@ -1,5 +1,3 @@
-# Links and references
-
 ## Basic documents
 
 [European Commission for Democracy through Law: Agreements establishing the Commonwealth of Independent States](https://www.justsecurity.org/wp-content/uploads/2022/03/alma-alta-commonwealth-of-independent-states-december-1991.pdf) 
