@@ -31,6 +31,21 @@ https://news.un.org/ru/audio/2015/10/1030441
 New York Times, 1992-01-03 : 
 "Frankly, we were lucky the General Assembly wasn't in session," a diplomat said. "Otherwise we might have had howls of fury to contend with." (Paul Lewis, West Acts to Defer Issue of New U.N. Council Seats, N.Y. Times, Jan. 3, 1992, at A6.)
 
+### How does Russia justify its participation in the work of the UN?
+
+Russia insists that the Soviet Union did not cease to exist, but changed its name to "Russian Federation". 
+
+On December 24, 1991 (Christmas Eve) President of the Russian Federation (RSFSR) Boris Yeltsin Letter has sent a [letter](https://web.archive.org/web/20031123143520/http:/www.iaea.org/Publications/Documents/Infcircs/Others/inf397.shtml#att2) to the Secretary-General of the United Nations, containing the following: 
+
+> I request that the name "the Russian Federation" should be used in the United Nations in place of the name "the Union of Soviet Socialist Republics" 
+
+That's it. No discussion in UN, no decisions of General Assebmly or Security Counciel, no advisory opinion of The International Court of Justice, no opinions of the Sixth (Legal) Committee of GA. 
+
+This is still a position of RF. As spokesperson of MFA of RF Maria Zakharova has written in her [article](https://actualcomment.ru/o-pravovykh-osnovaniyakh-chlenstva-rf-v-oon-i-bezgramotnosti-deyateley-ikh-osparivayushchikh-2202141353.html) of 14 February 2002:
+
+> Despite changes in territory, length of borders, population size, etc., the state called "USSR" did not ceased to exist, but continued its international legal personality under the name "Russian Federation"
+
+
 -------------- 
 
 [Links and references](/ageyev/un-su/wiki/Links-and-references)
