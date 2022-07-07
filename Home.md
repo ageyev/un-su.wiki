@@ -33,4 +33,4 @@ New York Times, 1992-01-03 :
 
 -------------- 
 
-[Links and references](/Links-and-references)
+[Links and references](/ageyev/un-su/wiki/Links-and-references)
