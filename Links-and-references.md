@@ -12,7 +12,12 @@
 
 [Wikipedia: General Assembly resolution 2758 (XXVI) of 25 October 1971 (Restoration of the lawful rights of the People’s Republic of China in the United Nations)](https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2758)
 
-[General Assembly resolution 2758 (XXVI) of 25 October 1971 (Restoration of the lawful rights of the People’s Republic of China in the United Nations)](https://en.wikisource.org/wiki/United_Nations_General_Assembly_Resolution_2758) 
+[General Assembly resolution 2758 (XXVI) of 25 October 1971 (Restoration of the lawful rights of the People’s Republic of China in the United Nations)](https://en.wikisource.org/wiki/United_Nations_General_Assembly_Resolution_2758)  
+
+[Меморандум про взаєморозуміння з питання правонаступництва щодо договорів колишнього Союзу РСР, які представляють взаємний інтерес (укр/рос)](https://zakon.rada.gov.ua/laws/show/997_231)
+
+[Рішення Ради глав держав-учасниць Співдружності Незалежних Держав (про правонаступництво щодо договорів, які становлять взаємний інтерес, державної власності, державних архівів, боргів та активів колишнього СРСР) (укр/рос)](https://zakon.rada.gov.ua/laws/show/997_230) 
+
 
 ## History 
 
